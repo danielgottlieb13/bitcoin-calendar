@@ -71,10 +71,10 @@ EVENTS = [
      "On August 1, 2017, the user-activated soft fork (UASF, BIP 148) "
      "movement came to a head and users — not miners or corporations — "
      "proved they rule Bitcoin. The climax of the Blocksize War."),
-    (date(2021, 8, 8), True, "♾️ Bitcoin Infinity Day",
-     "August 8 (8/8 — an 8 on its side is ∞). Celebrates that everything "
-     "divided by 21 million is Bitcoin's true exchange rate: ∞/21M. "
-     "Popularized by Knut Svanholm."),
+    (date(2021, 8, 21), True, "♾️ Bitcoin Infinity Day",
+     "August 21 (8/21 — an 8 on its side is ∞, over 21 million: ∞/21M). "
+     "Celebrates that everything divided by 21 million is Bitcoin's true "
+     "exchange rate. Popularized by Knut Svanholm."),
     (date(2010, 8, 15), True, "Value Overflow Incident Anniversary",
      "On August 15, 2010, a bug let someone create 184 billion BTC in "
      "block 74,638. Satoshi and developers fixed it and forked it away "
